@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lauren McCann | Biological Sciences ePortfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f7;--surface:#fff;--ink:#16241f;--muted:#51625c;--line:#d5dfdb;--eosin:#b83a74;--hema:#4a3f96;--serif:"Spectral",Georgia,serif;--sans:"Public Sans",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a17;--surface:#16251f;--ink:#e8f0ed;--muted:#a3b5ae;--line:#2a3d36;--eosin:#e07aa8;--hema:#a79cf0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a17;--surface:#16251f;--ink:#e8f0ed;--muted:#a3b5ae;--line:#2a3d36;--eosin:#e07aa8;--hema:#a79cf0;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--hema)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--eosin);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+.hero{display:grid;grid-template-columns:220px 1fr;gap:2rem;align-items:start;padding:3rem 0 2.5rem}
+.hero img{width:220px;height:auto;border-radius:4px;border:3px solid var(--eosin)}
+h1{font:700 clamp(2.2rem,5.5vw,3.5rem)/1.05 var(--serif);margin:0 0 .5rem}
+.sub{color:var(--hema);font-weight:600;margin:0 0 1rem}
+.hero p{margin:0 0 .75rem;max-width:40rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav ul{display:flex;gap:.5rem;list-style:none;margin:0 auto;padding:.6rem 1.25rem;max-width:960px}
+nav a{display:block;padding:.4rem .9rem;border-radius:6px;color:var(--muted);text-decoration:none;font-weight:600}
+nav a[aria-current="page"]{background:var(--hema);color:var(--bg)}
+.view{display:none;padding:2.5rem 0 3rem}.view.on{display:block}
+h2{font:600 1.9rem/1.2 var(--serif);margin:0 0 1rem}
+h3{font:600 1.25rem/1.3 var(--serif);margin:0 0 .25rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 .75rem}
+.block{margin:0 0 2.25rem}
+.todo{background:var(--surface);border:1px dashed var(--eosin);border-radius:4px;padding:1rem 1.25rem}
+.entry{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--eosin);border-radius:4px;padding:1.25rem 1.5rem;margin:0 0 1.5rem}
+.entry p{margin:.4rem 0}
+.refl{border-top:1px solid var(--line);padding-top:.75rem;margin-top:1rem!important;color:var(--muted)}
+.cols{columns:2;margin:.25rem 0;padding-left:1.1rem}
+.pubs{padding-left:1.1rem}.pubs li{margin:0 0 .75rem}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0;align-items:start}
+figure{margin:0}
+figure.small{max-width:240px}
+figure img{width:100%;height:auto;border-radius:4px;display:block}
+figcaption{font-size:.88rem;color:var(--muted);margin-top:.35rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}.hero img{width:200px}.cols{columns:1}}
+</style>
+</head>
+<body>
+<header class="wrap hero">
+<img src="images/image1.jpg" alt="Headshot of Lauren McCann">
+<div>
+<h1>Lauren McCann</h1>
+<p class="sub">Accelerated Bachelor’s/Master’s Student, Department of Biological Sciences, Auburn University</p>
+<p><strong>About me.</strong> I am a senior at Auburn University majoring in Integrative Biology. I was recently accepted into the accelerated bachelor’s/master’s program under the supervision of Dr. Laurie Stevison, and I am excited to further my education at Auburn and build on my research experiences. Broadly, I am interested in evolution and genetics, and I hope to build a career in research.</p>
+</div>
+</header>
+<nav aria-label="Pages"><ul>
+<li><a href="#home" data-v="home">Home</a></li>
+<li><a href="#my-experiences-at-auburn" data-v="my-experiences-at-auburn">My experiences at Auburn</a></li>
+</ul></nav>
+<main class="wrap">
+<div class="view" id="v-home">
+<div class="block"><h2>Glad I found you</h2>
+<p>I wrote this portfolio for graduate school selection committees, future employers, and search committees. The next page, My experiences at Auburn, shows my coursework, research, work, and campus involvement at Auburn University.</p></div>
+<div class="block"><h2>My four-year plan</h2>
+<p>I will graduate this spring, 2027, with a Bachelor of Science in Integrative Biology. The next academic year I will devote to finishing my master’s thesis research and relevant coursework. I aim to graduate with my master’s degree in spring 2028. After graduation, I hope to find an industry job for a few years and then possibly pursue a PhD.</p></div>
+</div>
+<div class="view" id="v-my-experiences-at-auburn">
+<h2>My experiences at Auburn</h2>
+<p class="meta">Nine artifacts from my coursework, research, work, and campus involvement at Auburn University.</p>
+<article class="entry"><h3>Relevant coursework</h3><p class="meta">Integrative Biology, Auburn University</p><ul class="cols"><li>Genetics</li><li>Evolution and Systematics</li><li>Ecology</li><li>Microbiology</li><li>Genomics</li><li>Comparative Anatomy</li><li>Vertebrate Biodiversity</li><li>Animal Behavior</li><li>Computational Biology</li><li>Professional Aspects of Biology</li></ul></article>
+<article class="entry"><h3>Stevison Lab Member</h3><p class="meta">Roles over a year and a half of membership: undergraduate researcher, graduate researcher, and undergraduate lab manager</p><p>I served in multiple roles in the lab, moving from undergraduate research to graduate research and working as the undergraduate lab manager. <a href="https://sites.google.com/site/lstevison">Stevison Lab website</a></p><div class="figs"><figure class=""><img src="images/image2.jpg" alt="Five members of the Stevison Lab standing on a wooden deck outdoors" loading="lazy"><figcaption>Stevison Lab members</figcaption></figure><figure class=""><img src="images/image3.jpg" alt="Group photo of the Stevison Lab on a lawn under a large tree" loading="lazy"><figcaption>Stevison Lab group photo</figcaption></figure></div></article>
+<article class="entry"><h3>Undergraduate/Graduate Research</h3><p class="meta">Stevison Lab, Auburn University, since March 2025</p><p>Through this experience I have received mentorship from multiple faculty members with PhDs as well as PhD students. I have worked with PhD students on chapters of their dissertations that will become peer-reviewed manuscripts for two separate NIH-funded projects.</p><p>I was accepted into the accelerated bachelor’s/master’s program in summer 2026 and have since moved into graduate student roles.</p></article>
+<article class="entry"><h3>Undergraduate Lab manager</h3><p class="meta">Stevison Lab, Auburn University</p><p>I began my research career as the undergraduate lab manager. I kept the laboratory clean and compliant, troubleshot a stock validation protocol, and co-authored the manuscript and protocol for publication. I also helped organize and run outreach materials at events such as Destination STEM and helped organize the scientific conference SEPEEG. <a href="https://webhome.auburn.edu/~lss0021/sepeeg26/">SEPEEG website</a></p><div class="figs"><figure class=""><img src="images/image4.jpg" alt="Five volunteers in orange shirts at a Destination STEM event" loading="lazy"><figcaption>Destination STEM outreach event</figcaption></figure><figure class=""><img src="images/image5.jpg" alt="Genetics display with pedigree charts themed on Harry Potter and Avatar, genotype tally sheets, and large foam allele dice" loading="lazy"><figcaption>Outreach materials at Destination STEM</figcaption></figure></div></article>
+<article class="entry"><h3>Publications</h3><p class="meta">Stevison Lab, 2026</p><ul class="pubs"><li>Shiran MG, NP Bailey, <strong>L McCann</strong>, NR Rivera-Rincón, EC Saurette, and LS Stevison. 2026. Efficient RFLP-based Protocol for Routine Authentication of Drosophila. <em>microPublication Biology</em>. <a href="https://micropublication.org/journals/biology/micropub-biology-001949">micropublication.org</a></li><li><strong>L McCann</strong>, NR Rivera-Rincón, EC Saurette, MG Shiran, and LS Stevison. 2026. Protocol: Routine Authentication of Drosophila using RFLP Markers. <em>Protocols.io</em>. <a href="https://dx.doi.org/10.17504/protocols.io.q26g7n3mklwz/v1">doi.org/10.17504/protocols.io.q26g7n3mklwz/v1</a></li></ul></article>
+<article class="entry"><h3>Awards</h3><p class="meta">Undergraduate Employee of the Year, Critical Thinking (2026)</p><p>I received the Undergraduate Employee of the Year award for critical thinking.</p><div class="figs"><figure class="small"><img src="images/image6.jpg" alt="Lauren holding an award trophy next to a woman, in front of a screen reading Congrats 2026 Award Winners" loading="lazy"><figcaption>2026 Award Winners ceremony</figcaption></figure></div></article>
+<article class="entry"><h3>Learning assistant</h3><p class="meta">Large precalculus lecture of about 300 students</p><p>I assisted in a large precalculus lecture, held office hours, and served as a resource for additional academic support. The role required time management, tutoring skills, and a strong understanding of the course material. I also worked closely with the professor, formed a strong professional relationship, and excelled in a paired pedagogy course.</p></article>
+<article class="entry"><h3>COSAM Orientation Leader</h3><p class="meta">College of Science and Mathematics student services, 13 Camp War Eagle sessions</p><p>I worked with the Auburn College of Science and Mathematics student services team to orient incoming students, help them register for courses, and familiarize them with their curriculum and program requirements.</p></article>
+<article class="entry"><h3>Campus Involvement</h3><p class="meta">Leadership and service beyond the classroom</p><ul class="pubs"><li><strong>Student Government Association cabinet member (Spring 2025 to Spring 2026).</strong> As Director of Research and Assessment, I fulfilled research requests, surveys, and benchmarking reports of peer institutions to help Student Government serve the student body. The role required professional communication, timeliness, and teamwork.</li><li><strong>Delta Delta Delta Greek Sing chair (January 2025 to Spring 2027).</strong> In my third term, I lead a chapter of 350 members in philanthropic service that has raised over $10,000 for Habitat for Humanity, and I led a smaller group of 40 members in practices for the event. I received the Creativity Award both years.</li><li><strong>Order of Omega honor society (Spring 2026 to present).</strong> Selected for academic excellence and for excellence in service through my sorority.</li></ul></article>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Lauren McCann</div></footer>
+<script>
+(function(){
+var names=["home","my-experiences-at-auburn"];
+function show(){
+  var h=(location.hash||"").slice(1);if(names.indexOf(h)<0)h="home";
+  names.forEach(function(n){
+    document.getElementById("v-"+n).classList.toggle("on",n===h);
+    var a=document.querySelector('nav a[data-v="'+n+'"]');
+    if(n===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+  });
+}
+window.addEventListener("hashchange",function(){show();window.scrollTo(0,document.querySelector("nav").offsetTop);});
+show();
+})();
+</script>
+</body>
+</html>
